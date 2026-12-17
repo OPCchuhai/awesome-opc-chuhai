@@ -251,6 +251,7 @@
 - [ShotTide](https://shottide.com/) — Jianyu Chen · [CJianYu](https://github.com/CJianYu)：写好脚本和分镜，补上旁白，导出一支短片。
 - [Tapemoon](https://tapemoon.com) — [suio03](https://github.com/suio03)：上传一整首歌，按人声生成一支对得上歌词的音乐视频。
 - [Captions Generator](https://captionsgenerator.app/) — [iaminyu](https://github.com/iaminyu)：丢进一条视频，得到跟每个词对齐的字幕，改字、换样式或译成别的语言后，导出成片或 SRT。
+- [SpokesX](https://www.spokesx.com/) — [LanternW](https://github.com/LanternW)：把品牌资料和同一位可复用 AI 发言人存进工作区，输入脚本或提示词持续批量生成口播与营销短视频，审完字幕和声明后直接导出成片。
 
 ### 🎵 音乐 / Music
 
