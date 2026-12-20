@@ -286,6 +286,7 @@
 - [BayesChat](https://bayeschat.xyz) — [fan3cn](https://github.com/fan3cn)：在 iPhone 上用自己的模型密钥聊天，对话记忆留在手机里，需要时再接上 MCP 工具。
 - [PetWaits](https://petwaits.com/) — ZHANG LINGQING：用一张自家猫狗的照片，做成会在桌面上唱歌、陪你工作的桌宠。
 - [DisconfirmAI](https://disconfirmai.com/) — [tumingke0](https://github.com/tumingke0)：做一个判断之前，先整理可能推翻它的公开材料，并附上原文链接。
+- [ReMynd](https://remyndai.com) — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### 🎲 游戏 / Games
 
