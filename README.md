@@ -223,6 +223,7 @@
 - [React Email](https://react.email/) — 用 React 编写交易邮件模板的开源方案，常与 Resend 等发送服务一起用。
 - [WXT](https://wxt.dev/) — 浏览器扩展开发框架，适合一个人把 AI 能力做成 Chrome / Edge 插件并上架到海外商店。
 - [Supabase Getting Started](https://supabase.com/docs/guides/getting-started) — 官方入门与示例入口，适合给出海产品加上认证、数据库和存储。
+- [A7s Builder](https://github.com/A7s-AI/a7s-builder) — MIT 开源的 Cloudflare 全栈 AI 产品与 SaaS 起步脚手架（TanStack Start + Workers/D1/R2 + 官方 `cf` CLI），内置认证、8 语多语言与 Stripe / Dodo Payments / Waffo 三网关收款，适合用编程 Agent 快速搭出海产品；配套中文页见 [builder.a7s.ai/zh](https://builder.a7s.ai/zh/)。
 
 <a id="ai-出海项目--showcase" name="ai-出海项目--showcase"></a>
 
