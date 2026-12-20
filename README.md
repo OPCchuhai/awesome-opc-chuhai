@@ -243,6 +243,7 @@
 - [TattooTryOn](https://tattootryon.app/) — [Yuzu-Peel](https://github.com/Yuzu-Peel)：把纹身图样放在自己手臂或小腿的照片上，先看它贴合肤色和光线之后的样子。
 - [My Face Analyzer](https://myfaceanalyzer.com) — deepblue1991：一张正脸自拍就能在照片上看到脸型、对称和黄金比例，计算在浏览器里完成；详细报告里还有按这张脸生成的发型试戴。
 - [Spaceora](https://spaceora.app/) — [Zin](https://github.com/zina26)：拍一张房间或院子的照片，预览换成真实家具之后的布置，院子则按当地气候挑选植物。
+- [Ace Data Cloud Studio](https://studio.acedata.cloud/) — [Ace Data Cloud](https://github.com/AceDataCloud)：把客户自带的商品照做成菜单海报初稿，并通过带品牌的工作台让客户先试一项任务。
 
 ### 🎬 视频 / Video
 
