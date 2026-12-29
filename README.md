@@ -251,6 +251,7 @@
 - [ShotTide](https://shottide.com/) — Jianyu Chen · [CJianYu](https://github.com/CJianYu)：写好脚本和分镜，补上旁白，导出一支短片。
 - [Tapemoon](https://tapemoon.com) — [suio03](https://github.com/suio03)：上传一整首歌，按人声生成一支对得上歌词的音乐视频。
 - [Captions Generator](https://captionsgenerator.app/) — [iaminyu](https://github.com/iaminyu)：丢进一条视频，得到跟每个词对齐的字幕，改字、换样式或译成别的语言后，导出成片或 SRT。
+- [NENE Video](https://nene.video/) — [tengbot](https://github.com/tengbot)：输入一句简短需求或网址，免登录预览 60fps 代码动效与分镜，按需单次购入额度导出视频，无订阅绑定。
 
 ### 🎵 音乐 / Music
 
