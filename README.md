@@ -187,6 +187,7 @@
 - [PoweredByAI](https://poweredbyai.app/) — 面向 AI 产品的展示目录，适合把刚上线的 AI SaaS 或网站提交到可被浏览的列表里（提交规则以官网为准）。
 - [W2Solo](https://w2solo.com/) — 中文独立开发者社区，适合用中文讨论一人公司产品、收早期反馈，再把正式发布放到英文目录。
 - [AlternativeTo](https://alternativeto.net/) — 软件替代品目录，适合已经有明确竞品、希望被比较搜索找到的工具。
+- [Altworthy](https://altworthy.com/submit) — 面向想换掉科技巨头旗下应用的用户，独立开发者可在验证域名后免费提交同类产品供用户比较。
 
 <a id="content--acquisition--内容与获客" name="content--acquisition--内容与获客"></a>
 
