@@ -286,6 +286,7 @@
 - [BayesChat](https://bayeschat.xyz) — [fan3cn](https://github.com/fan3cn)：在 iPhone 上用自己的模型密钥聊天，对话记忆留在手机里，需要时再接上 MCP 工具。
 - [PetWaits](https://petwaits.com/) — ZHANG LINGQING：用一张自家猫狗的照片，做成会在桌面上唱歌、陪你工作的桌宠。
 - [DisconfirmAI](https://disconfirmai.com/) — [tumingke0](https://github.com/tumingke0)：做一个判断之前，先整理可能推翻它的公开材料，并附上原文链接。
+- [ChatPine](https://chatpine.com/) — [liu-cn](https://github.com/liu-cn)：用已有帮助文档回答访客问题，遇到退款等需要人工处理的情况时可以连同聊天记录转交客服。
 
 ### 🎲 游戏 / Games
 
